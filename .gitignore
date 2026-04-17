@@ -1,0 +1,17 @@
+# Ignore virtual environment
+venv/
+
+# Ignore dataset and images
+dataset/
+test_images/
+
+# Ignore outputs
+runs/
+outputs/
+
+# Ignore model weights
+*.pt
+
+# Ignore cache
+__pycache__/
+*.pyc
